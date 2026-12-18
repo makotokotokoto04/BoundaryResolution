@@ -1,24 +1,54 @@
-# Boundary Image — Stage 1
+# 境界解像 (Boundary Resolution)
 
-## Requirements
-- A desktop browser (Chrome, Edge, Firefox, or Safari)
-- No build tools or external libraries are required
+An interactive artwork exploring the relationship between boundaries, perception, and image resolution.
 
-## Run
-1. Extract this folder.
-2. Keep the folder structure unchanged.
-3. Open `index.html` in a browser.
+## Overview
 
-If your browser blocks local image loading, run a local static server from this folder:
-- VS Code: install/use the Live Server extension, then choose "Open with Live Server".
-- Or use Python: `python -m http.server 8000`
-  Then open `http://localhost:8000`.
+境界解像 is an interactive artwork in which drawing a line across an image divides it into separate polygonal regions. Each region is rendered with a different pixel resolution according to its area.
 
-## Stage 1 acceptance checks
-- The test image appears.
-- The whole image is visible; no part is cropped.
-- The image proportions are not distorted.
-- Resizing the browser keeps the image centered and correctly scaled.
-- The browser console has no errors.
+As more boundaries are added, the image gradually reveals details through changes in resolution. The work explores how dividing an image can influence the way we perceive and recognize visual information.
 
-The image in `assets/source-image.png` is a temporary test image and can be replaced later.
+## Interaction
+
+- Draw a stroke across the image to create a boundary.
+- The stroke is approximated as a straight line and extended to the image edges.
+- The image is divided into polygonal regions, each rendered at a resolution determined by its area.
+
+## Technologies
+
+- HTML
+- CSS
+- JavaScript
+- HTML Canvas API
+
+## Implementation
+
+The application uses Total Least Squares (TLS) to estimate a straight line from the input stroke. Convex polygon clipping is then used to divide existing regions.
+
+Each region is rendered using area-dependent pixelation, subtle refraction, and blur effects. Canvas is used for the image processing and rendering.
+
+## Project Structure
+
+```text
+boundary-image/
+├── index.html
+├── style.css
+├── js/
+│   └── main.js
+├── assets/
+│   └── source-image.jpg
+├── README.md
+└── .gitignore
+```
+
+## Running Locally
+
+Open the project using a local development server, then access it through a web browser.
+
+## Credits
+
+Source image: [Add the image source and license information here.]
+
+## License
+
+No license has been specified yet.
