@@ -30,7 +30,7 @@ Each region is rendered using area-dependent pixelation, subtle refraction, and 
 ## Project Structure
 
 ```text
-boundary-image/
+Boundary Resolution/
 ├── index.html
 ├── style.css
 ├── js/
@@ -47,8 +47,8 @@ Open the project using a local development server, then access it through a web 
 
 ## Credits
 
-Source image: [Add the image source and license information here.]
+Source image: Makoto Kato
 
 ## License
 
-No license has been specified yet.
+
